@@ -235,7 +235,8 @@
     ],
     "2026-12-01": [
       "monthly",
-      "morning"
+      "morning",
+      "midday"
     ]
   },
   "last_weekly": "2026-11-27",
