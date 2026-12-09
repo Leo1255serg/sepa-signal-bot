@@ -1,10 +1,5 @@
 {
   "jobs": {
-    "2026-08-12": [
-      "morning",
-      "midday",
-      "close_check"
-    ],
     "2026-08-13": [
       "morning",
       "midday",
@@ -240,6 +235,9 @@
       "morning",
       "midday",
       "close_check"
+    ],
+    "2026-12-09": [
+      "morning"
     ]
   },
   "last_weekly": "2026-12-04",
