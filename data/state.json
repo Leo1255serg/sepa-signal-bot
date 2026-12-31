@@ -248,7 +248,8 @@
     ],
     "2026-12-31": [
       "morning",
-      "midday"
+      "midday",
+      "close_check"
     ]
   },
   "last_weekly": "2026-12-25",
