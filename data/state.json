@@ -248,7 +248,8 @@
       "close_check"
     ],
     "2027-01-01": [
-      "monthly"
+      "monthly",
+      "morning"
     ]
   },
   "last_weekly": "2026-12-25",
