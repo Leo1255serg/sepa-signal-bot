@@ -251,9 +251,10 @@
       "monthly",
       "morning",
       "midday",
-      "close_check"
+      "close_check",
+      "weekly"
     ]
   },
-  "last_weekly": "2026-12-25",
+  "last_weekly": "2027-01-01",
   "last_monthly": "2027-01"
 }
